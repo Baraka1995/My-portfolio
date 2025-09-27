@@ -1,7 +1,7 @@
 import React from 'react'
 import feedbackImg from '../assets/feedback.jpg';
 import umsImg from '../assets/sms.jpg';
-import loginImg from '../assets/login.jpg';
+import loginImg from '../assets/Login.jpg';
 
 const demoProjects = [
   {
